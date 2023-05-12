@@ -176,3 +176,9 @@
 - https://github.com/Saverio976/Raytracer/blob/dev/scenes/documentation/zebramaterial.yaax
 
 ![zebramaterial yaax0 ppm](https://github.com/Saverio976/Raytracer/assets/57769503/6bf59cc5-483d-4e92-8214-f9b0c2589bd4)
+
+# Obj Primitive
+
+- https://github.com/Saverio976/Raytracer/blob/dev/scenes/sceneObj.yaax
+
+![DisplaySfmlScreenshot_testit0_0](https://github.com/Saverio976/Raytracer/assets/57769503/66e2d5e1-ca4c-49b2-98d8-5853b4cb90a9)
